@@ -17,6 +17,7 @@ minimumReleaseAgeExclude:
     - "@shapediver/*"
     - "@types/webgi"
 overrides:
+    dompurify: ^3.5.1
     minimatch@10: ^11.0.1
 peerDependencyRules:
     allowedVersions:
